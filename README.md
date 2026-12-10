@@ -6,7 +6,9 @@ QOCAST Plus uses one **FISHBall** for both transmitting and receiving. Watch the
 
 ## Download
 
-Download the portable ZIP from the [releases page](../../releases), extract it to a writable folder, and run `QOCast.exe`. Version 0.1.0 is an early release.
+Download the portable ZIP from the [releases page](../../releases), extract it to a writable folder, and run `QOCast.exe`. QOCAST Plus is an early release.
+
+If you have version 0.1.0, ignore its update notification: it incorrectly points to standard QOCAST. Download the newer Plus release from this page instead.
 
 ## What you need
 

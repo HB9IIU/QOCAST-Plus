@@ -1,0 +1,15 @@
+# QOCAST Plus
+
+**QO-100 DATV transmit and receive for Windows, controlled from your browser.**
+
+QOCAST Plus uses one **FISHBall** for both transmitting and receiving. Watch the QO-100 wideband transponder, choose a signal to receive, and transmit your own video from the same page.
+
+## What you need
+
+- Windows 10 or 11, 64-bit
+- A FISHBall 7020 with [Tezuka firmware](https://github.com/F5OEO/tezuka_fw) and the DATV modulator, connected over Ethernet
+- A QO-100 station and an LNB connected to the FISHBall receive input through a bias-T
+
+The FISHBall does not supply power to the LNB. Do not feed LNB voltage into its receive input.
+
+QOCAST Plus is by HB9IIU.

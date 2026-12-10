@@ -2,6 +2,8 @@
 
 **QO-100 DATV transmit and receive for Windows, controlled from your browser.**
 
+QOCAST Plus is derived from [QOCAST](https://github.com/HB9IIU/QOCAST).
+
 QOCAST Plus uses one **FISHBall** for both transmitting and receiving. Watch the QO-100 wideband transponder, choose a signal to receive, and transmit your own video from the same page.
 
 ## Download

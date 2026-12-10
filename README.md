@@ -4,6 +4,10 @@
 
 QOCAST Plus uses one **FISHBall** for both transmitting and receiving. Watch the QO-100 wideband transponder, choose a signal to receive, and transmit your own video from the same page.
 
+## Download
+
+Download the portable ZIP from the [releases page](../../releases), extract it to a writable folder, and run `QOCast.exe`. Version 0.1.0 is an early release.
+
 ## What you need
 
 - Windows 10 or 11, 64-bit
